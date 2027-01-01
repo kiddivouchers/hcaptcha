@@ -1,7 +1,7 @@
 {
     "require-dev": {
         "phpstan/phpstan": "^2.3.7",
-        "phpstan/extension-installer": "^1.4.3",
+        "phpstan/extension-installer": "^1.4.4",
         "phpstan/phpstan-strict-rules": "^2.1.2",
         "phpstan/phpstan-phpunit": "^2.1.4",
         "staabm/annotate-pull-request-from-checkstyle": "^1.8.7"
